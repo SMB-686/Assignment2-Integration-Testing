@@ -39,4 +39,4 @@ jobs:
       - name: Run integration tests
         run: npm test
         env:
-          DATABASE_URL: postgresql://postgres:5432@localhost:5433/assignment2_db
+          DATABASE_URL: postgresql://postgres:5432@localhost:5432/assignment2_db
